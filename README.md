@@ -178,6 +178,3 @@ kotlin.incremental=false
 
 Then run `flutter clean` and `flutter run` again.
 
-## License
-
-Add your license here (for example MIT).
