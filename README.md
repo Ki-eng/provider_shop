@@ -36,10 +36,14 @@ lib/
 │   ├── cart_screen.dart          # Cart details, quantities, totals
 │   └── favorites_screen.dart     # Favorite products
 └── widgets/
+    ├── app_bar_buttons.dart      # Cart and favorites icons with badges
+    ├── cart_bar.dart      
+    ├── cart_item_card.dart      # Cart and favorites icons with badges
+    ├── empty_state.dart      # Cart and favorites icons with badges 
+    ├── product_list.dart      # Cart and favorites icons with badges
     ├── product_tile.dart         # Product row (add, stepper, favorite)
     ├── quantity_stepper.dart     # [-] 2 [+] control
-    ├── app_bar_buttons.dart      # Cart and favorites icons with badges
-    └── empty_state.dart          # Reusable "nothing here" message
+    └── summary_panel.dart          # Reusable "nothing here" message
 test/
 ├── shop_provider_test.dart       # Unit tests for ShopProvider
 └── app_flow_test.dart            # Widget tests across screens
