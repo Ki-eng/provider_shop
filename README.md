@@ -1,6 +1,6 @@
 # Provider Shop
 
-A Flutter shopping app that demonstrates state management with the [`provider`](https://pub.dev/packages/provider) package. A single `ChangeNotifier` holds the product list, the cart, the favorites and the search text, and every screen reads from it. No data is passed through widget constructors.
+A Flutter shopping app that demonstrates state management with the [`provider`](https://pub.dev/packages/provider) package. A single `ChangeNotifier` holds the product list, the cart, the favorites, and the search text, and every screen reads from it. No data is passed through widget constructors.
 
 ## Features
 
@@ -93,7 +93,7 @@ ChangeNotifierProvider(
 )
 ```
 
-Because it sits above `MaterialApp`, every screen pushed with `Navigator` (cart, favorites) can reach the same `ShopProvider` instance. `ChangeNotifierProvider` also disposes the object when the app closes.
+Because it sits above `MaterialApp`, every screen pushed with `Navigator` (cart, favorites) can reach the same `ShopProvider` instance. `ChangeNotifierProvider` also disposes of the object when the app closes.
 
 ### 3. Reading and updating state from widgets
 
@@ -141,7 +141,7 @@ This is why a change on the home screen shows up on the cart screen with no manu
 
 ### Persistence
 
-On startup `ShopProvider.load()` reads the saved cart quantities and favorite IDs from `shared_preferences`. After every change `_persist()` writes them back. Writes are queued so they always finish in the order they were requested.
+On startup, `ShopProvider.load()` reads the saved cart quantities and favorite IDs from `shared_preferences`. After every change, `_persist()` writes them back. Writes are queued so they always finish in the order they were requested.
 
 ## Getting started
 
@@ -165,12 +165,12 @@ flutter run
 flutter test
 ```
 
-The tests cover adding, updating, removing and clearing cart items, favorites, search filtering, listener notifications, persistence across a simulated restart, and state sharing between the home, cart and favorites screens.
+The tests cover adding, updating, removing, and clearing cart items, favorites, search filtering, listener notifications, persistence across a simulated restart, and state sharing between the home, cart, and favorites screens.
 
 ## Troubleshooting
 
 **Windows: `Could not close incremental caches ... this and base files have different roots`**
-This happens when the project and the Flutter pub cache are on different drives (for example the project on `F:\` and the cache on `C:\`). Either keep the project on the same drive as the pub cache, or add this line to `android/gradle.properties`:
+This happens when the project and the Flutter pub cache are on different drives (for example, the project on `F:\` and the cache on `C:\`). Either keep the project on the same drive as the pub cache, or add this line to `android/gradle.properties`:
 
 ```properties
 kotlin.incremental=false
